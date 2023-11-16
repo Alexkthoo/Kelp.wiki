@@ -1,5 +1,3 @@
-https://www.youtube.com/watch?v=geTya4scFWo for restaurants ref
-
 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
