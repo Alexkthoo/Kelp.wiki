@@ -6,7 +6,7 @@
 
 ![image](https://github.com/Alexkthoo/Kelp/assets/133064443/2dcedb6b-630b-496c-9315-704274d4ddc5)
 
-![image](https://github.com/Alexkthoo/Kelp/assets/133064443/5b004970-8aa8-4aff-8018-6662db5e28dd)
+![image](https://github.com/Alexkthoo/Kelp/assets/133064443/7829dff7-44ec-487e-a745-a24a610cb2d2)
 
 
 
